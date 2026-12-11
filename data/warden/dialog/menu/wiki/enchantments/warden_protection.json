@@ -128,7 +128,7 @@
           { "text": "\n" },
           {
             "translate": "ultimate_warden.menu.wiki.enchantments.warden_protection.obtaining.found",
-            "fallback": "Can also be found in chests in the Temple",
+            "fallback": "Can also be found in the Temple",
             "color": "gray"
           }
         ]

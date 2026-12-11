@@ -9,7 +9,7 @@
             }
         },
         "hidden": false,
-        "title": {"translate": "ultimate_warden.advancements.statistics.playtime.1h.title", "fallback": "The Adventure Begins"},
+        "title": {"translate": "ultimate_warden.advancements.statistics.playtime.1h.title", "fallback": "A Warden Adventure"},
         "description": {"translate": "ultimate_warden.advancements.statistics.playtime.1h.description", "fallback": "Play Ultimate Warden for 1 hour"},
         "frame": "task",
         "announce_to_chat": true,
