@@ -1,5 +1,4 @@
-execute as @a[tag=warden.dungeon] run damage @s 6 lightning_bolt
-execute as @a[tag=warden.dungeon] at @s run summon lightning_bolt
+execute as @a[tag=warden.dungeon] at @s run function warden:dungeon/boss/fight/lightning_attack/damage with storage warden:settings/difficulty EliteWarden
 
 execute in warden:ultimatewarden run tp @e[tag=elite_warden] -62 80 77
 execute as @e[tag=elite_warden] run effect give @s levitation 3 1 true

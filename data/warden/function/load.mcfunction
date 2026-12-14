@@ -21,6 +21,7 @@ function warden:technical/menu/statistics/playtime/playtime
 # Scoreboard Load
 function warden:scoreboard_load
 schedule function warden:technical/version/load 1s
+function warden:technical/settings/difficulty
 
 # Bossbar
 schedule function warden:bossbar/bossbar_reset 1s replace

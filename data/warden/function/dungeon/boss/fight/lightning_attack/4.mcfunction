@@ -1,5 +1,4 @@
-execute as @a[tag=warden.dungeon] run damage @s 6 lightning_bolt
-execute as @a[tag=warden.dungeon] at @s run summon lightning_bolt
+execute as @a[tag=warden.dungeon] at @s run function warden:dungeon/boss/fight/lightning_attack/damage with storage warden:settings/difficulty EliteWarden
 
 tag @e[tag=elite_warden] remove warden.bossbar.color.yellow
 execute in warden:ultimatewarden run tp @e[tag=elite_warden] -48 80 63

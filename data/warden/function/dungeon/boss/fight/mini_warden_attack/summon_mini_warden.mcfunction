@@ -1,0 +1,1 @@
+$execute as @e[tag=elite_warden] at @s in warden:ultimatewarden run summon warden ~ ~ ~-4 {CustomName:[{text:"Mini Warden",color:blue}],Health:$(MiniWardenAttackMiniWardenHealth),attributes:[{id:"max_health",base:$(MiniWardenAttackMiniWardenHealth)}],DeathLootTable:"warden:dungeon/mobs/mini_warden",Brain:{memories:{"minecraft:dig_cooldown":{value:{}, ttl:9999999L}}}}

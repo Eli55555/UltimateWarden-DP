@@ -1,4 +1,4 @@
-execute as @e[tag=elite_warden] at @s in warden:ultimatewarden run summon warden ~ ~ ~-4 {CustomName:[{text:"Mini Warden",color:blue}],Health:250,attributes:[{id:"max_health",base:250}],DeathLootTable:"warden:dungeon/mobs/mini_warden",Brain:{memories:{"minecraft:dig_cooldown":{value:{}, ttl:9999999L}}}}
+function warden:dungeon/boss/fight/mini_warden_attack/summon_mini_warden with storage warden:settings/difficulty EliteWarden
 scoreboard players set ultimatewarden warden.dungeon.elite_warden.attack.mini_warden 0
 tag @e[tag=elite_warden] remove warden.bossbar.color.green
 

@@ -7,9 +7,7 @@ execute as @e[tag=elite_warden] at @s in warden:ultimatewarden run damage @s 0 m
 data merge entity @e[tag=elite_warden,limit=1] {Anger: 120}
 
 # Effect
-effect give @e[tag=elite_warden] speed 10 2 true
-effect give @e[tag=elite_warden] strength 10 1 true
-effect give @a[tag=warden.dungeon] darkness 10 3 true
+function warden:dungeon/boss/fight/hunt_attack/effects with storage warden:settings/difficulty EliteWarden
 
 # Schedule
 schedule function warden:dungeon/boss/fight/hunt_attack/2 10s

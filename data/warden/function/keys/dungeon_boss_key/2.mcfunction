@@ -9,4 +9,4 @@ execute if score ultimatewarden warden.dungeon.activated matches 1 run scoreboar
 clear @s nautilus_shell[custom_data={warden.keys.dungeon.boss_key:1b}]
 
 
-execute if score ultimatewarden warden.dungeon.activated matches 2 run schedule function warden:dungeon/boss/fight/spawn_boss 1s
+execute if score ultimatewarden warden.dungeon.activated matches 2 run function warden:dungeon/boss/fight/spawn_boss with storage warden:settings/difficulty EliteWarden

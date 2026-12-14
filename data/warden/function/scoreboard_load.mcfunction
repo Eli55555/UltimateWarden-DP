@@ -83,6 +83,7 @@ scoreboard objectives add warden.settings.bossbar_activated dummy
 scoreboard objectives add warden.settings.bossbar_amount dummy
 scoreboard objectives add warden.settings.dungeon_activated dummy
 scoreboard objectives add warden.settings.temple_activated dummy
+scoreboard objectives add warden.settings.difficulty dummy
 
 
 
@@ -148,3 +149,4 @@ scoreboard players add ultimatewarden warden.settings.bossbar_amount 0
 execute if score ultimatewarden warden.settings.bossbar_amount matches 0 run scoreboard players set ultimatewarden warden.settings.bossbar_amount 15
 scoreboard players add ultimatewarden warden.settings.dungeon_activated 0
 scoreboard players add ultimatewarden warden.settings.temple_activated 0
+scoreboard players add ultimatewarden warden.settings.difficulty 0

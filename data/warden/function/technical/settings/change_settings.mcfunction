@@ -3,6 +3,7 @@ $scoreboard players set ultimatewarden warden.settings.bossbar_activated $(bossb
 $scoreboard players set ultimatewarden warden.settings.bossbar_amount $(bossbar_amount)
 $scoreboard players set ultimatewarden warden.settings.dungeon_activated $(dungeon_activated)
 $scoreboard players set ultimatewarden warden.settings.temple_activated $(temple_activated)
+$scoreboard players set ultimatewarden warden.settings.difficulty $(difficulty)
 
 function warden:technical/settings/storage_save
 
