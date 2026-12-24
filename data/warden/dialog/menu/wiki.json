@@ -13,20 +13,124 @@
         {
           "type": "object",
           "object": "atlas",
-          "atlas": "minecraft:items",
-          "sprite": "minecraft:item/enchanted_book"
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk",
+          "color": "white"
         },
-        " ",
         {
-          "translate": "ultimate_warden.menu.button.wiki.enchantments",
-          "fallback": "Enchantments"
+          "text": " "
         },
-        " ",
+        {
+          "translate": "ultimate_warden.menu.button.wiki.dungeon",
+          "fallback": "Dungeon",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/dungeon"
+      }
+    },
+    {
+      "label": [
         {
           "type": "object",
           "object": "atlas",
           "atlas": "minecraft:items",
-          "sprite": "minecraft:item/enchanted_book"
+          "sprite": "ultimate_warden:item/icons/ancient_ring",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.button.wiki.temple",
+          "fallback": "Temple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/ancient_ring",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/temple"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.button.wiki.keys",
+          "fallback": "Keys"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_leave_key",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/keys"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.button.wiki.enchantments",
+          "fallback": "Enchantments"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
         }
       ],
       "action": {
@@ -34,30 +138,37 @@
         "dialog": "warden:menu/wiki/enchantments"
       }
     },
-     {
+    {
       "label": [
         {
           "type": "object",
           "object": "atlas",
           "atlas": "minecraft:items",
-          "sprite": "ultimate_warden:item/dungeon_key"
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
         },
-        " ",
         {
-          "translate": "ultimate_warden.menu.button.wiki.keys",
-          "fallback": "Keys"
+          "text": " "
         },
-        " ",
+        {
+          "translate": "ultimate_warden.menu.button.wiki.loot",
+          "fallback": "Loot",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
         {
           "type": "object",
           "object": "atlas",
           "atlas": "minecraft:items",
-          "sprite": "ultimate_warden:item/dungeon_leave_key"
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
         }
       ],
       "action": {
         "type": "minecraft:show_dialog",
-        "dialog": "warden:menu/wiki/keys"
+        "dialog": "warden:menu/wiki/loot"
       }
     },
     {

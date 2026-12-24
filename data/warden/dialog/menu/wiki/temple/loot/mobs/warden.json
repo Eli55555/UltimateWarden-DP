@@ -1,0 +1,310 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.temple",
+      "fallback": "Temple",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.mobs",
+      "fallback": "Mobs & Bosses",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "entity.minecraft.warden",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:warden_spawn_egg",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "entity.minecraft.warden",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "entity.minecraft.warden",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.info.temple_warden",
+        "fallback": "Dropped by Wardens from Warden Spawners and from the Ancient Ring and Ancient Warden fights.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "1–5"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "36.6%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "68.9%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/bread",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.bread",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "24.4%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "53.3%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "18.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "43.2%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "12.2%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "31.2%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "6.1%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "16.9%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.enchantment.warden_protection",
+          "fallback": "Warden Protection",
+          "color": "blue"
+        },
+        {
+          "text": " I–IV",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.4%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "7.1%",
+          "color": "gold"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/temple/loot/mobs"
+    }
+  }
+}

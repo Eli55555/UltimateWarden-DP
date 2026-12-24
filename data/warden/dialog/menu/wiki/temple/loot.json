@@ -1,0 +1,142 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.temple",
+      "fallback": "Temple",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    }
+  ],
+  "can_close_with_escape": true,
+  "columns": 2,
+  "actions": [
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/barrel_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.barrels",
+          "fallback": "Barrels",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/barrel_top",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/temple/loot/barrels"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/trial_spawner_side_active",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.spawners",
+          "fallback": "Spawners",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/trial_spawner_side_active",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/temple/loot/spawners"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/warden_spawn_egg",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.mobs",
+          "fallback": "Mobs & Bosses",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/warden_spawn_egg",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/temple/loot/mobs"
+      }
+    },
+    {
+      "label": {
+        "translate": "ultimate_warden.menu.button.back",
+        "fallback": "« Back",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/temple"
+      }
+    }
+  ]
+}

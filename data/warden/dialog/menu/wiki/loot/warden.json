@@ -1,0 +1,276 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "entity.minecraft.warden",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:warden_spawn_egg",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "entity.minecraft.warden",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "entity.minecraft.warden",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.info.default_warden",
+        "fallback": "Dropped by every Warden without its own loot table, e.g. in the Overworld.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "1–5"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "30.8%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "62.2%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_shrieker_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.sculk_shrieker",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "26.9%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "57%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.enchantment.warden_slayer",
+          "fallback": "Warden Slayer",
+          "color": "gold"
+        },
+        {
+          "text": " I–IV",
+          "color": "gold"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "23.1%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "51.3%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_shrieker_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.warden_shrieker",
+          "fallback": "Warden Shrieker",
+          "color": "aqua",
+          "hover_event": {
+            "action": "show_text",
+            "value": {
+              "translate": "ultimate_warden.menu.wiki.loot.can_summon",
+              "fallback": "Can summon Wardens",
+              "color": "gray"
+            }
+          }
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "19.2%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "44.9%",
+          "color": "yellow"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.guaranteed",
+          "fallback": "Guaranteed",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.dungeon_key",
+          "fallback": "Dungeon Key",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "100%",
+          "color": "green"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/loot"
+    }
+  }
+}

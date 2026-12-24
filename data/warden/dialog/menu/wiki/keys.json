@@ -25,25 +25,130 @@
           "type": "object",
           "object": "atlas",
           "atlas": "minecraft:items",
-          "sprite": "ultimate_warden:item/dungeon_key"
+          "sprite": "ultimate_warden:item/dungeon_key",
+          "color": "white"
         },
-        " ",
+        {
+          "text": " "
+        },
         {
           "translate": "ultimate_warden.keys.dungeon.dungeon_key",
           "fallback": "Warden Dungeon Key",
           "color": "blue"
         },
-        " ",
+        {
+          "text": " "
+        },
         {
           "type": "object",
           "object": "atlas",
           "atlas": "minecraft:items",
-          "sprite": "ultimate_warden:item/dungeon_key"
+          "sprite": "ultimate_warden:item/dungeon_key",
+          "color": "white"
         }
       ],
       "action": {
         "type": "minecraft:show_dialog",
         "dialog": "warden:menu/wiki/keys/dungeon_key"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_leave_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.home_key",
+          "fallback": "Dungeon Home Key",
+          "color": "green"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_leave_key",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/keys/home_key"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_boss_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.boss_key",
+          "fallback": "Dungeon Boss Key",
+          "color": "yellow"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_boss_key",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/keys/boss_key"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/temple_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.temple.temple_key",
+          "fallback": "Temple Key",
+          "color": "red"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/temple_key",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/keys/temple_key"
       }
     },
     {

@@ -128,7 +128,13 @@
           { "text": "\n" },
           {
             "translate": "ultimate_warden.menu.wiki.enchantments.warden_slayer.obtaining.found",
-            "fallback": "Can also be found in the Dungeon and Temple",
+            "fallback": "Can also be found in Ancient City chests",
+            "color": "gray"
+          },
+          { "text": "\n" },
+          {
+            "translate": "ultimate_warden.menu.wiki.enchantments.warden_slayer.obtaining.skin",
+            "fallback": "The Warden Sword Skin grants it at level IV",
             "color": "gray"
           }
         ]

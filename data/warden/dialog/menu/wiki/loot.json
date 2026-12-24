@@ -1,0 +1,98 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    }
+  ],
+  "can_close_with_escape": true,
+  "columns": 2,
+  "actions": [
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/warden_spawn_egg",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "entity.minecraft.warden"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/warden_spawn_egg",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/loot/warden"
+      }
+    },
+    {
+      "label": [
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_catalyst_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.ancient_city",
+          "fallback": "Ancient City",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_catalyst_top",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki/loot/ancient_city"
+      }
+    },
+    {
+      "label": {
+        "translate": "ultimate_warden.menu.button.back",
+        "fallback": "« Back",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "warden:menu/wiki"
+      }
+    }
+  ]
+}

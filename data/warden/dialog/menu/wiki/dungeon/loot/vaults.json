@@ -1,0 +1,819 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.dungeon",
+      "fallback": "Dungeon",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.vaults",
+      "fallback": "Vaults",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:vault",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "block.minecraft.vault",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "block.minecraft.vault",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.found_in",
+        "fallback": "Found in: %s",
+        "with": [
+          {
+            "translate": "ultimate_warden.menu.button.wiki.dungeon",
+            "fallback": "Dungeon",
+            "color": "white"
+          }
+        ],
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/vault_front_on",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.normal",
+          "fallback": "Normal",
+          "color": "white"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.requires",
+        "fallback": "Requires: %s",
+        "with": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "type": "object",
+                "object": "atlas",
+                "atlas": "minecraft:items",
+                "sprite": "ultimate_warden:item/dungeon_vault_normal_key",
+                "color": "white"
+              },
+              {
+                "text": " "
+              },
+              {
+                "translate": "ultimate_warden.keys.dungeon.vault_normal",
+                "fallback": "Dungeon Vault Key",
+                "color": "blue"
+              }
+            ]
+          }
+        ],
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "3–9"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "24.7%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "78.7%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "18.5%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "68.2%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/bread",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.bread",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "15.4%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "61.3%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/cooked_beef",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "13.6%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "56.5%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/ominous_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.ominous_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "12.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "53.1%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/diamond",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.diamond",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "6.2%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "31.2%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/dungeon_leave_key",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.home_key",
+          "fallback": "Dungeon Home Key",
+          "color": "green"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "4.9%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "25.8%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/warden_sword_skin",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.warden_sword.skin",
+          "fallback": "Warden Sword - Skin",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "17%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "1.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "7.2%",
+          "color": "gold"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/vault_front_on_ominous",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.ominous",
+          "fallback": "Ominous",
+          "color": "aqua"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.requires",
+        "fallback": "Requires: %s",
+        "with": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "type": "object",
+                "object": "atlas",
+                "atlas": "minecraft:items",
+                "sprite": "ultimate_warden:item/dungeon_vault_ominous_key",
+                "color": "white"
+              },
+              {
+                "text": " "
+              },
+              {
+                "translate": "ultimate_warden.keys.dungeon.vault_ominous",
+                "fallback": "Ominous Dungeon Vault Key",
+                "color": "blue"
+              }
+            ]
+          }
+        ],
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "3–6"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "28.6%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "76.4%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "20%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "62.2%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/silence_armor_trim_smithing_template",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "trim_pattern.minecraft.silence",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "11.4%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "41.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/netherite_scrap",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.netherite_scrap",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "11.4%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "41.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/totem_of_undying",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.totem_of_undying",
+          "color": "yellow"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "8.6%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "32.9%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/diamond_block",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.diamond_block",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "8.6%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "32.9%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/netherite_ingot",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.netherite_ingot",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.7%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "23.1%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/warden_pickaxe_skin",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.warden_pickaxe.skin",
+          "fallback": "Warden Pickaxe - Skin",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.9%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "12.2%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/warden_axe_skin",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.warden_axe.skin",
+          "fallback": "Warden Axe - Skin",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.9%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "12.2%",
+          "color": "gold"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/dungeon/loot"
+    }
+  }
+}

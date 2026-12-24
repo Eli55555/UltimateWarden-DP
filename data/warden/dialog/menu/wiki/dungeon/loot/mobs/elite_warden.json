@@ -1,0 +1,333 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.dungeon",
+      "fallback": "Dungeon",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.mobs",
+      "fallback": "Mobs & Bosses",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.mobs.elite_warden",
+      "fallback": "Elite Warden",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:warden_spawn_egg",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "ultimate_warden.mobs.elite_warden",
+            "fallback": "Elite Warden",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "ultimate_warden.mobs.elite_warden",
+          "fallback": "Elite Warden",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "6–12"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "46.9%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "99.3%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "25%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "91.2%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "9.4%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "58%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/netherite_scrap",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.netherite_scrap",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "6.2%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "43.6%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/silence_armor_trim_smithing_template",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "trim_pattern.minecraft.silence",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "6.2%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "43.6%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/warden_pickaxe_skin",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.warden_pickaxe.skin",
+          "fallback": "Warden Pickaxe - Skin",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "24.7%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/warden_axe_skin",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.warden_axe.skin",
+          "fallback": "Warden Axe - Skin",
+          "color": "blue"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "24.7%",
+          "color": "yellow"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/dungeon/loot/mobs"
+    }
+  }
+}

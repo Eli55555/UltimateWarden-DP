@@ -1,0 +1,179 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.dungeon",
+      "fallback": "Dungeon",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.mobs",
+      "fallback": "Mobs & Bosses",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.mobs.mini_warden",
+      "fallback": "Mini Warden",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:warden_spawn_egg",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "ultimate_warden.mobs.mini_warden",
+            "fallback": "Mini Warden",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "ultimate_warden.mobs.mini_warden",
+          "fallback": "Mini Warden",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.guaranteed",
+          "fallback": "Guaranteed",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " ×1–5",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "100%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": " ×1–2",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "100%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " ×1–8",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "100%",
+          "color": "green"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/dungeon/loot/mobs"
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.keys",
+      "fallback": "Keys",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.keys.dungeon.home_key",
+      "fallback": "Dungeon Home Key",
+      "color": "green"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:nautilus_shell",
+        "count": 1,
+        "components": {
+          "item_name": [
+            {
+              "translate": "ultimate_warden.keys.dungeon.home_key",
+              "fallback": "Dungeon Home Key",
+              "color": "green",
+              "italic": false
+            }
+          ],
+          "lore": [
+            {
+              "text": ""
+            },
+            {
+              "translate": "ultimate_warden.keys.dungeon.home_key.lore.1",
+              "fallback": "Hold it for 10 seconds to",
+              "color": "gray",
+              "italic": false
+            },
+            {
+              "translate": "ultimate_warden.keys.dungeon.home_key.lore.2",
+              "fallback": "return to the overworld.",
+              "color": "gray",
+              "italic": false
+            }
+          ],
+          "item_model": "ultimate_warden:dungeon_leave_key",
+          "damage_resistant": {
+            "types": "#minecraft:is_fire"
+          },
+          "custom_data": {
+            "warden.keys.dungeon.home_key": 1
+          },
+          "rarity": "epic"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "ultimate_warden.keys.dungeon.home_key",
+          "fallback": "Dungeon Home Key",
+          "color": "green"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.keys.home_key.info",
+        "fallback": "Lets you leave the Warden Dungeon and return to the Overworld",
+        "color": "gray"
+      },
+      "width": 360
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.header.obtaining",
+          "fallback": "Obtaining",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.keys.home_key.obtaining",
+          "fallback": "Found in Dungeon Barrels and Vaults",
+          "color": "gray"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/barrel_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.barrels",
+          "fallback": "Barrels",
+          "color": "white"
+        },
+        {
+          "text": ": ",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.chance",
+          "fallback": "%1$s per roll | %2$s at least once",
+          "with": [
+            {
+              "text": "5.6%",
+              "color": "gold"
+            },
+            {
+              "text": "34.7%",
+              "color": "yellow"
+            }
+          ],
+          "color": "gray"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/vault_front_on",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "",
+          "extra": [
+            {
+              "translate": "ultimate_warden.menu.wiki.loot.vaults",
+              "fallback": "Vaults",
+              "color": "white"
+            },
+            {
+              "text": " ("
+            },
+            {
+              "translate": "ultimate_warden.menu.wiki.loot.normal",
+              "fallback": "Normal",
+              "color": "white"
+            },
+            {
+              "text": ")"
+            }
+          ]
+        },
+        {
+          "text": ": ",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.chance",
+          "fallback": "%1$s per roll | %2$s at least once",
+          "with": [
+            {
+              "text": "4.9%",
+              "color": "red"
+            },
+            {
+              "text": "25.8%",
+              "color": "yellow"
+            }
+          ],
+          "color": "gray"
+        }
+      ],
+      "width": 360
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.header.usage",
+          "fallback": "Usage",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.home_key.lore.1",
+          "fallback": "Hold it for 10 seconds to",
+          "color": "gray"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.keys.dungeon.home_key.lore.2",
+          "fallback": "return to the overworld.",
+          "color": "gray"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.keys.consumed",
+          "fallback": "You lose the key after using it",
+          "color": "gray"
+        }
+      ],
+      "width": 360
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.header.details",
+          "fallback": "Details",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.keys.fire_resistant",
+          "fallback": "Fire resistant: the key won't burn up in fire or lava",
+          "color": "gray"
+        }
+      ],
+      "width": 360
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/keys"
+    }
+  }
+}

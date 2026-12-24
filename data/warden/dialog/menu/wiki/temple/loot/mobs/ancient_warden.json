@@ -1,0 +1,338 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.temple",
+      "fallback": "Temple",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.mobs",
+      "fallback": "Mobs & Bosses",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.mobs.ancient_warden",
+      "fallback": "Ancient Warden",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:warden_spawn_egg",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "ultimate_warden.mobs.ancient_warden",
+            "fallback": "Ancient Warden",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "ultimate_warden.mobs.ancient_warden",
+          "fallback": "Ancient Warden",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "3–8"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "31.2%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "84.5%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_carrot",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_carrot",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "25%",
+          "color": "yellow"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "76.9%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.golden_apple",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "18.8%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "66%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "12.5%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "50.8%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/diamond_block",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.diamond_block",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "8.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "37.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/netherite_ingot",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.netherite_ingot",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "4.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "20.7%",
+          "color": "yellow"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.guaranteed",
+          "fallback": "Guaranteed",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "ultimate_warden:item/icons/ancient_sword_upgrade",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.tools.ancient_warden_sword.upgrade",
+          "fallback": "Ancient Sword - Upgrade",
+          "color": "yellow"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "100%",
+          "color": "green"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/temple/loot/mobs"
+    }
+  }
+}

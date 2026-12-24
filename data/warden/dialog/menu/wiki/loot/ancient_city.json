@@ -1,0 +1,1252 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    {
+      "translate": "ultimate_warden.menu.button.wiki",
+      "fallback": "Wiki",
+      "color": "gold"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.button.wiki.loot",
+      "fallback": "Loot",
+      "color": "white"
+    },
+    {
+      "text": " » ",
+      "color": "dark_gray"
+    },
+    {
+      "translate": "ultimate_warden.menu.wiki.loot.ancient_city",
+      "fallback": "Ancient City",
+      "color": "gold"
+    }
+  ],
+  "can_close_with_escape": true,
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:sculk_catalyst",
+        "count": 1,
+        "components": {
+          "item_name": {
+            "translate": "ultimate_warden.menu.wiki.loot.ancient_city",
+            "fallback": "Ancient City",
+            "color": "gold"
+          }
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "ultimate_warden.menu.wiki.loot.ancient_city",
+          "fallback": "Ancient City",
+          "color": "gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.found_in",
+        "fallback": "Found in: %s",
+        "with": [
+          {
+            "translate": "ultimate_warden.menu.wiki.loot.ancient_city",
+            "fallback": "Ancient City",
+            "color": "white"
+          }
+        ],
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "ultimate_warden.menu.wiki.loot.legend",
+        "fallback": "Each roll picks one item. First value: chance per roll. Second value: chance to get it at least once.",
+        "color": "gray"
+      },
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "5–10"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.enchantment.warden_slayer",
+          "fallback": "Warden Slayer",
+          "color": "gold"
+        },
+        {
+          "text": " I–IV",
+          "color": "gold"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "8.5%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "48.1%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/coal",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.coal",
+          "color": "white"
+        },
+        {
+          "text": " ×6–15",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "7.4%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "43.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/potion",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.potion.effect.regeneration",
+          "color": "white"
+        },
+        {
+          "text": " II",
+          "color": "white"
+        },
+        {
+          "text": " ×1–3",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "33.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " (",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.random_enchantment",
+          "fallback": "Random Enchantment",
+          "color": "gray"
+        },
+        {
+          "text": ")",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "33.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.book",
+          "color": "white"
+        },
+        {
+          "text": " ×3–10",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "33.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/bone",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.bone",
+          "color": "white"
+        },
+        {
+          "text": " ×1–15",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "33.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/soul_torch",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.soul_torch",
+          "color": "white"
+        },
+        {
+          "text": " ×1–15",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5.3%",
+          "color": "gold"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "33.3%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/echo_shard",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.echo_shard",
+          "color": "white"
+        },
+        {
+          "text": " ×1–3",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "4.3%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "27.6%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/disc_fragment_5",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.disc_fragment_5",
+          "color": "white"
+        },
+        {
+          "text": " ×1–3",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "4.3%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "27.6%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/enchanted_book",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "enchantment.minecraft.swift_sneak",
+          "color": "gray"
+        },
+        {
+          "text": " I–III",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.sculk",
+          "color": "white"
+        },
+        {
+          "text": " ×4–10",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_sensor_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.sculk_sensor",
+          "color": "white"
+        },
+        {
+          "text": " ×1–3",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/candle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.candle",
+          "color": "white"
+        },
+        {
+          "text": " ×1–4",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/amethyst_shard",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.amethyst_shard",
+          "color": "white"
+        },
+        {
+          "text": " ×1–15",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.experience_bottle",
+          "color": "white"
+        },
+        {
+          "text": " ×1–3",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/glow_berries",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.glow_berries",
+          "color": "white"
+        },
+        {
+          "text": " ×1–15",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/iron_leggings",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.iron_leggings",
+          "color": "white"
+        },
+        {
+          "text": " (",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.enchanted",
+          "fallback": "Enchanted",
+          "color": "gray"
+        },
+        {
+          "text": ")",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "3.2%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "21.5%",
+          "color": "yellow"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/compass_00",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.compass",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:blocks",
+          "sprite": "minecraft:block/sculk_catalyst_top",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "block.minecraft.sculk_catalyst",
+          "color": "white"
+        },
+        {
+          "text": " ×1–2",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/name_tag",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.name_tag",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/diamond_hoe",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.diamond_hoe",
+          "color": "white"
+        },
+        {
+          "text": " (",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.enchanted",
+          "fallback": "Enchanted",
+          "color": "gray"
+        },
+        {
+          "text": ")",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/lead",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.lead",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/diamond_horse_armor",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.diamond_horse_armor",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/leather",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.leather",
+          "color": "white"
+        },
+        {
+          "text": " ×1–5",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/music_disc_13",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "jukebox_song.minecraft.13",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/music_disc_cat",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "jukebox_song.minecraft.cat",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/diamond_leggings",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.diamond_leggings",
+          "color": "white"
+        },
+        {
+          "text": " (",
+          "color": "gray"
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.enchanted",
+          "fallback": "Enchanted",
+          "color": "gray"
+        },
+        {
+          "text": ")",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "2.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "14.8%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/golden_apple",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "item.minecraft.enchanted_golden_apple",
+          "color": "light_purple"
+        },
+        {
+          "text": " ×1–2",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "1.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "7.7%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/music_disc_otherside",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "jukebox_song.minecraft.otherside",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "1.1%",
+          "color": "red"
+        },
+        {
+          "text": " | ",
+          "color": "dark_gray"
+        },
+        {
+          "text": "7.7%",
+          "color": "gold"
+        }
+      ],
+      "width": 400
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": ""
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.rolls",
+          "fallback": "Rolls: %s",
+          "with": [
+            "1"
+          ],
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/barrier",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "ultimate_warden.menu.wiki.loot.nothing",
+          "fallback": "Nothing",
+          "color": "gray"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "93.8%",
+          "color": "green"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/ward_armor_trim_smithing_template",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "trim_pattern.minecraft.ward",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "5%",
+          "color": "gold"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "type": "object",
+          "object": "atlas",
+          "atlas": "minecraft:items",
+          "sprite": "minecraft:item/silence_armor_trim_smithing_template",
+          "color": "white"
+        },
+        {
+          "text": " "
+        },
+        {
+          "translate": "trim_pattern.minecraft.silence",
+          "color": "white"
+        },
+        {
+          "text": "  "
+        },
+        {
+          "text": "1.2%",
+          "color": "red"
+        }
+      ],
+      "width": 400
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "ultimate_warden.menu.button.back",
+      "fallback": "« Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "warden:menu/wiki/loot"
+    }
+  }
+}
